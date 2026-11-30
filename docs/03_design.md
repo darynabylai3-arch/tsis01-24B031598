@@ -2,6 +2,9 @@
 
 Status: final for submission. Teacher approval at Checkpoint #02 still pending.
 
+
+> Note: the teacher allowed the student to choose the architecture and design decisions. The decisions below are the student's own, with trade-offs. Reported by the student; not yet confirmed in writing.
+
 ## Sitemap and wireframes
 Sitemap: one page with anchors `#intro`, `#education`, `#subjects`, `#activities`, `#projects`, `#plans`, `#contact`, `#privacy`. See `diagrams/sitemap.puml`.
 Wireframes: desktop and mobile layouts are described in `diagrams/wireframes.md`. Mobile: single column, language buttons at the top right, sections stacked.
