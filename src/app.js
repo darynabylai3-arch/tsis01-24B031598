@@ -4,6 +4,9 @@
   var T = {
     en: {
       title: "Abylay Daryn — Personal website",
+      description: "Abylay Daryn: KBTU Informational Systems student interested in machine learning and data science.",
+      "contact.telegram": "Telegram",
+      "contact.linkedin": "LinkedIn",
       brand: "Abylay Daryn",
       "intro.title": "Abylay Daryn",
       "intro.text": "Informational Systems student at KBTU. I am interested in machine learning and data science, and I am learning them on my own.",
@@ -29,6 +32,9 @@
     },
     ru: {
       title: "Абылай Дарын — Личный сайт",
+      description: "Абылай Дарын: студент KBTU по специальности «Информационные системы», интересуется машинным обучением и data science.",
+      "contact.telegram": "Telegram",
+      "contact.linkedin": "LinkedIn",
       brand: "Абылай Дарын",
       "intro.title": "Абылай Дарын",
       "intro.text": "Я студент KBTU по специальности «Информационные системы». Меня интересуют машинное обучение и data science, и я изучаю их самостоятельно.",
@@ -54,6 +60,9 @@
     },
     kk: {
       title: "Абылай Дарын — Жеке сайт",
+      description: "Абылай Дарын: KBTU-дың «Ақпараттық жүйелер» мамандығының студенті, машиналық оқыту мен деректер ғылымына қызығады.",
+      "contact.telegram": "Telegram",
+      "contact.linkedin": "LinkedIn",
       brand: "Абылай Дарын",
       "intro.title": "Абылай Дарын",
       "intro.text": "Мен KBTU-дың «Ақпараттық жүйелер» мамандығының студентімін. Машиналық оқыту мен деректер ғылымына қызығамын және оларды өз бетімше үйреніп жатырмын.",
@@ -86,6 +95,8 @@
     if (!dict) return;
     document.documentElement.lang = lang;
     document.title = dict.title;
+    var meta = document.querySelector('meta[data-i18n-meta="description"]');
+    if (meta && dict.description) meta.setAttribute("content", dict.description);
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
       if (key in dict && key !== "title") el.textContent = dict[key];

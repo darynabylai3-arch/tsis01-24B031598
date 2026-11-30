@@ -147,6 +147,8 @@ main > * { min-width: 0; }
 
 /* ---------- cards ---------- */
 
+[data-section] { scroll-margin-top: 5rem; }
+
 .block {
   padding: 1.3rem 1.4rem;
   border: 1px solid var(--glass-border);
