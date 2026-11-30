@@ -4,7 +4,7 @@
 No automated test suite. Checks were run in Chrome using JavaScript on the page (DOM checks, language switching, scroll width) and recorded in `tests.csv` as T-01 to T-13. A 375 px frame check was used because the browser window could not be resized.
 
 ## Manual user testing
-Done (T-14). Alibek Anuarbek (another person; name published with his consent) tested the site on a MacBook (M4 Pro) and an iPhone 13. He switched all three languages, pressed every button and reported no defects. The browser used was not recorded.
+Done (T-14). Alibek Anuarbek (another person; name published with his consent) tested the site on a MacBook (M4 Pro) and an iPhone 13. He switched all three languages, pressed every button and reported no defects. The browser was Chrome.
 
 ## Defects and corrections
 | Found | Where | Fix | Commit |
