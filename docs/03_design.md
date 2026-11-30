@@ -1,6 +1,6 @@
 # Design
 
-Status: draft. Needs teacher approval at Checkpoint #02.
+Status: final for submission. Teacher approval at Checkpoint #02 still pending.
 
 ## Sitemap and wireframes
 Sitemap: one page with anchors `#intro`, `#education`, `#subjects`, `#activities`, `#projects`, `#plans`, `#contact`, `#privacy`. See `diagrams/sitemap.puml`.
@@ -19,8 +19,9 @@ Header with the brand and three language buttons. Anchor links to each section. 
 ## Language switching
 - Buttons `data-testid="lang-kk|ru|en"`.
 - On click, `app.js` replaces the text of every `data-i18n` element from dictionary `T`, sets `<html lang>` and `document.title`, and updates `aria-pressed` on the buttons.
-- Default language is English.
+- Default language is English. Anchored sections use `scroll-margin-top` so the sticky header does not hide them.
 - The choice is not stored between visits (no storage used).
+- A `?lang=kk|ru|en` URL parameter selects the language on load, so each language has a shareable link.
 
 ## Storage
 No storage. All content is in the HTML and JavaScript files. No cookies, localStorage or server data.

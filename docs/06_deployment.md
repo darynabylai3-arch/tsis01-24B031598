@@ -8,13 +8,16 @@
 https://darynabylay.site.je/
 
 ## Release tag
-v1.0 — not yet created. To be tagged on the final commit after the review and checkpoints.
+v1.0 — created on the final commit (see submission/04_Demo.txt and the form). Tag moved once, after the review fixes, so that the tag points to the files on GitHub.
 
 ## Launch date
 2026-11-30 (first upload and checks on the live site).
 
 ## Screenshots
 Local screenshots in docs/evidence/screenshots/ (desktop and 375 px, KK, RU, EN). Live-site screenshots not yet saved.
+
+## Live site update
+After the review fixes the three files in `src/` were uploaded again to htdocs (index.html, style.css, app.js) so that the live site matches the tagged commit.
 
 ## Checks on hosted site
 - Opened in Chrome over HTTPS at "/" and "/?i=1" (InfinityFree address).

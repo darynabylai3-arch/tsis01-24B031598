@@ -1,6 +1,6 @@
 # Requirements baseline
 
-Status: draft. Needs teacher approval at Checkpoint #01.
+Status: final for submission. Teacher approval at Checkpoint #01 still pending.
 
 ## Target audience
 Teachers and classmates at KBTU, and recruiters for ML / data science junior roles, who want a short, truthful overview of the author.
@@ -30,8 +30,8 @@ Login and any protected area, contact form, blog, CMS, analytics, cookies, third
 
 ## Backlog and iterations
 Iteration 1 (done): FR-01 to FR-05, US-01 to US-04, AC-01 to AC-04, NFR-03, NFR-05, NFR-06.
-Iteration 2 (partly done): US-05, US-06, AC-05, AC-06, NFR-01, NFR-02, NFR-04.
-Changes after checkpoints: none yet.
+Iteration 2 (done): US-05, US-06, AC-05, AC-06, NFR-01, NFR-02, NFR-04. Tests in tests.csv.
+Changes after the code review: meta description and anchor offset (see 05_ai_review.md). Changes after checkpoints: none yet.
 
 ## Requirement set
 See `requirements.csv`: 8 FR, 6 NFR, 6 US, 6 AC. Stable IDs.
