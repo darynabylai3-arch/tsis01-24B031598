@@ -4,7 +4,7 @@
 No automated test suite. Checks were run in Chrome using JavaScript on the page (DOM checks, language switching, scroll width) and recorded in `tests.csv` as T-01 to T-13. A 375 px frame check was used because the browser window could not be resized.
 
 ## Manual user testing
-Not yet done. Required: at least one other person must test the site on a phone and a desktop in all three languages. Record their name (or role) only with permission, their defects and the corrections in this section.
+Done (T-14). A friend (another person; name not published) opened the site on a phone and on a PC and reported no defects. The tester's report did not list the languages, steps or devices in detail; if more detail is needed for the report, repeat the check with a short list of steps.
 
 ## Defects and corrections
 | Found | Where | Fix | Commit |
