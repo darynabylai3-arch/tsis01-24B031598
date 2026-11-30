@@ -9,7 +9,7 @@
 ## Links
 
 - Site (InfinityFree, HTTPS): not deployed yet
-- Repository: https://github.com/ (to be created)
+- Repository: https://github.com/darynabylai3-arch/tsis01-24B031598
 - Vibe platform: Claude
 
 ## Scope
