@@ -17,6 +17,8 @@ Student gave three local files (course lesson PDF, submission guide PDF, templat
 ```
 
 ## Complete response
+> NOTE: Summary written from memory of the session, not a verbatim copy. Replace with the exact text from the transcript before submission.
+
 Assistant listed the archive contents, read both PDFs and then replied:
 
 > Я прочитал все три файла. Вот что нужно сделать: TSIS #01 — индивидуальный сайт-визитка, который вы делаете через vibe-coding, на трёх языках (kk, ru, en), с полным инженерным процессом. Оценивают не только сайт, а и доказательства каждого этапа: требования, дизайн, тесты, ревью ИИ и запуск. Сдаются публичный GitHub-репозиторий `tsis01-<StudentID>` и форма Microsoft Forms с SHA коммита `v1.0`. Дедлайн 6 декабря 2026, 23:59 (UTC+5).

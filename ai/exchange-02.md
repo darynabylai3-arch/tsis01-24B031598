@@ -10,7 +10,7 @@ stage: planning
 Student asked what the project is about, then supplied ID, name, group, vibe platform and personal details. The assistant decided which items were private, and the student made the final choices.
 
 ## Exact prompt
-Messages, in order (translated from Russian in the record; originals kept):
+Messages, in order (original text, Russian and Kazakh):
 1. `расскажи о чем проэкт в целом что надо делать`
 2. `скажи какие тебе от меня нужны данные`
 3. `1. Claude` / `2. Informational Systems год обучение 2024-2028 24BD` / `3. 178 специализированный лицей Алматы` / `4. Шахматы, изучение истории и антропологии, программирование, сам изучаю мл и дата сайнс` / `5. участвовал в хакатонах, на ент набрал 131 балл` / `6. Прошел самых сложных учителей таких как калмурзаев по линейной алгебре и жаксылыков по сетям` / `7. Планы найти работу по проффесии мл инженера/дата сайнтиста и расти по карьере` / `8. Telegram @meteoritnah linked in https://www.linkedin.com/in/daryn-abylay-782b0139b/ почта darynabylai3@gmail.com`

@@ -13,6 +13,8 @@ Student asked to run the project. The first local server did not show the site.
 `запустика проэкт`
 
 ## Complete response
+> NOTE: Summary written from memory of the session, not a verbatim copy. Replace with the exact text from the transcript before submission.
+
 Assistant started `python3 -m http.server` on port 8000 and got HTTP 404. It then checked port 8765 and found an unrelated page ("Простой сайт") on it, because a different process held the port. The assistant did not stop that process, started the site on port 8011 and opened it in Chrome.
 
 ## Output used

@@ -13,6 +13,8 @@ Student asked the assistant to run the site and test it: language switching, sec
 `сделай` (after the assistant reported that the 375 px layout and the 12-test minimum were still missing).
 
 ## Complete response
+> NOTE: Summary written from memory of the session, not a verbatim copy. Replace with the exact text from the transcript before submission.
+
 Assistant loaded the browser tools and ran JavaScript checks on `http://127.0.0.1:8892/index.html`:
 - Switching KK, RU and EN changed `<html lang>` and `document.title`.
 - No empty `data-i18n` text in any language.

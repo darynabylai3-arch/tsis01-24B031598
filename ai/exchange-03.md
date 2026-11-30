@@ -13,6 +13,8 @@ Student asked the assistant to make the site from the gathered content: single p
 `да делай` (after the assistant asked to confirm starting the build), following the content decisions in exchange-02.
 
 ## Complete response
+> NOTE: Summary written from memory of the session, not a verbatim copy. Replace with the exact text from the transcript before submission.
+
 Assistant created three files:
 - `src/index.html` — semantic page with `data-section` blocks, three `data-testid="lang-*"` buttons, meta charset, viewport and title.
 - `src/app.js` — dictionary `T` for kk, ru and en, `data-i18n` text switching, `<html lang>` and `document.title` update.
