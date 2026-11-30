@@ -1,25 +1,33 @@
 # Supervision checkpoints
 
-Status: no checkpoint meetings were held. The student reports that the teacher said the checkpoints are not required (verbal, reported by the student; not yet confirmed in writing). No approvals are recorded here.
-
-Pending: a written confirmation from the teacher (for example a Teams message) that the checkpoints are waived. Until then, the five checkpoints from the lecture (slide 49) are listed as not held.
+Status: required by the course (lecture slide 49). None held yet. Each checkpoint needs a real meeting with the teacher; date and feedback are recorded only after the meeting happens.
 
 ## 01 Requirements
-- Status: not held (reported as waived by the teacher)
-- Teacher approval: none recorded
+- Status: not held
+- Date: not yet
+- Teacher feedback: not yet
+- Changes after checkpoint: not yet
 
 ## 02 Design
-- Status: not held (reported as waived by the teacher)
-- Teacher approval: none recorded
+- Status: not held
+- Date: not yet
+- Teacher feedback: not yet
+- Changes after checkpoint: not yet
 
 ## 03 Prototype
-- Status: not held (reported as waived by the teacher)
-- Teacher approval: none recorded
+- Status: not held
+- Date: not yet
+- Teacher feedback: not yet
+- Changes after checkpoint: not yet
 
 ## 04 Quality
-- Status: not held (reported as waived by the teacher)
-- Teacher approval: none recorded
+- Status: not held
+- Date: not yet
+- Teacher feedback: not yet
+- Changes after checkpoint: not yet
 
 ## 05 Launch
-- Status: not held (reported as waived by the teacher)
-- Teacher approval: none recorded
+- Status: not held
+- Date: not yet
+- Teacher feedback: not yet
+- Changes after checkpoint: not yet
