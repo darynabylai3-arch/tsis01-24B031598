@@ -1,0 +1,15 @@
+@startuml
+title Use case: visitor
+left to right direction
+actor Visitor
+rectangle "Personal website" {
+  usecase "Read a section" as UC1
+  usecase "Switch language (KK/RU/EN)" as UC2
+  usecase "Open contact link" as UC3
+  usecase "Read privacy statement" as UC4
+}
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+@enduml

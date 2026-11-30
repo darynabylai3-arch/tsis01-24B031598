@@ -1,0 +1,21 @@
+@startuml
+title Sitemap (single page with anchors)
+skinparam componentStyle rectangle
+node "index.html" {
+  [Intro #intro]
+  [Education #education]
+  [Subjects #subjects]
+  [Activities #activities]
+  [Projects #projects]
+  [Plans #plans]
+  [Contact #contact]
+  [Privacy #privacy]
+}
+[Intro #intro] --> [Education #education]
+[Education #education] --> [Subjects #subjects]
+[Subjects #subjects] --> [Activities #activities]
+[Activities #activities] --> [Projects #projects]
+[Projects #projects] --> [Plans #plans]
+[Plans #plans] --> [Contact #contact]
+[Contact #contact] --> [Privacy #privacy]
+@enduml

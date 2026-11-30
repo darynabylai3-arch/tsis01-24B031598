@@ -1,0 +1,15 @@
+@startuml
+title Components
+package "src/" {
+  [index.html] as HTML
+  [style.css] as CSS
+  [app.js] as JS
+  [Dictionary T (kk, ru, en)] as DICT
+}
+browser "Visitor browser" as B
+HTML --> CSS : link
+HTML --> JS : script
+JS --> DICT : reads translations
+JS --> HTML : replaces text, sets <html lang>, title
+B --> HTML : loads
+@enduml
