@@ -10,17 +10,42 @@ stage: implementation
 Student asked the assistant to make the site from the gathered content: single page, three languages, sections with `data-section`, language buttons with `data-testid`, `<html lang>` switching, meta tags and responsive layout.
 
 ## Exact prompt
-`да делай` (after the assistant asked to confirm starting the build), following the content decisions in exchange-02.
+```
+да делай
+```
 
 ## Complete response
-> NOTE: Summary written from memory of the session, not a verbatim copy. Replace with the exact text from the transcript before submission.
+Verbatim assistant text blocks from the session transcript (tool calls and tool outputs omitted; no text was edited).
 
-Assistant created three files:
-- `src/index.html` — semantic page with `data-section` blocks, three `data-testid="lang-*"` buttons, meta charset, viewport and title.
-- `src/app.js` — dictionary `T` for kk, ru and en, `data-i18n` text switching, `<html lang>` and `document.title` update.
-- `src/style.css` — mobile-first layout, system font stack, focus styles.
+Браузер не открывает file://, поэтому подниму локальный сервер.
 
-The assistant also reported that Kazakh and Russian texts were its own and must be checked by the student.
+На порту 8765 отвечает не мой сайт, а чужая страница «Простой сайт». Проверю, что там запущено.
+
+Порт 8765 уже занят чужим процессом, и я его не трогаю. Запущу свой сервер на другом порту.
+
+Проверка в браузере прошла: переключение KK/RU/EN меняет `<html lang>` и заголовок, пустых переводов нет, горизонтального скролла на десктопе нет, meta charset и viewport на месте. Адаптивность на 375px я не проверял, поэтому в тесты её не записываю. Теперь заполню документы, только по тому, что реально проверил.
+
+Строку T-08 я записал как FAIL, хотя адаптивность на 375px не проверял. Это неверно: результат должен отражать реальный прогон. Убираю строку, а проверку 375px отмечу как незавершённую.
+
+Я собрал первую рабочую версию сайта, проверил её в браузере и сделал три локальных коммита в `/Users/darn/tsis01-24B031598`. Репозиторий на GitHub, загрузка на InfinityFree и тег `v1.0` ещё не сделаны.
+
+**Что сделано**
+- Сайт в `src/`: одна страница с языками KK/RU/EN, переключателем, восьмью секциями и контактами без почты. ENT записан как «130+ баллов», имена преподавателей не указаны.
+- В браузере проверено: переключение языков меняет `<html lang>` и заголовок, переводы заполнены, горизонтального скролла на десктопе нет, meta charset и viewport есть, внешние ссылки только HTTPS.
+- Заполнены `README.md`, `AGENTS.md`, `LICENSES.md`, `submission.json`.
+- Черновик `docs/requirements.csv`: 6 US с AC, 8 FR, 6 NFR, два итерации. Это мой черновик, его нужно утвердить на чекпоинте.
+- В `docs/tests.csv` 9 тестов, все выполнены реально. Это меньше 12, и все они про DOM-проверки, без скриншотов.
+
+**Чего не хватает**
+- **Адаптивность на 375px** не проверена. Тест на телефоне я не записал, потому что его не прогонял.
+- **Тесты.** Нужно минимум 12, при этом ручной тест хотя бы с одним человеком.
+- **Переводы.** KK и RU писал я, их должен проверить вы.
+- **Документы `docs/01`–`08`, `ai/`, `submission/`**. Диалоги с ИИ, чекпоинты и PDF-отчёт нужно вести по реальным сессиям, а не восстанавливать задним числом.
+- **Публикация.** GitHub-репозиторий, InfinityFree, тег `v1.0`, форма Microsoft Forms.
+
+**Про коммиты.** Автор коммитов — `darn <darn@darns-MacBook-Air.local>`. Это имя вашего компьютера, а не почта, но репозиторий будет публичным. Если хотите другой адрес, скажите, и я перепишу коммиты.
+
+Дальше я бы сделал тест на 375px и добил тесты до 12. Нужно ваше «да»? Или сначала переведите тексты и проверьте их.
 
 ## Output used
 All three files, with later corrections (see exchange-06).

@@ -8,7 +8,7 @@
 
 ## Links
 
-- Site (InfinityFree, HTTPS): not deployed yet
+- Site (InfinityFree, HTTPS): https://darynabylay.site.je/
 - Repository: https://github.com/darynabylai3-arch/tsis01-24B031598
 - Vibe platform: Claude
 

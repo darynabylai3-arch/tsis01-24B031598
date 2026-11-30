@@ -1,25 +1,29 @@
 # Deployment and launch
 
-Status: not deployed yet.
-
 ## Hosting platforms (all must use HTTPS)
-- InfinityFree (planned): free hosting and free subdomain. Account not yet created.
-- GitHub (planned): public repository. Not yet created.
+- InfinityFree (free plan, free subdomain): used. HTTPS works in Chrome.
+- GitHub: public repository https://github.com/darynabylai3-arch/tsis01-24B031598.
 
 ## Public URL
-Not yet. Planned form: https://<subdomain>.freedev.app (exact name to be chosen by the student).
+https://darynabylay.site.je/
 
 ## Release tag
-Not yet. Planned: `v1.0`, created after final checks.
+v1.0 — not yet created. To be tagged on the final commit after the review and checkpoints.
 
 ## Launch date
-Not yet.
+2026-11-30 (first upload and checks on the live site).
 
 ## Screenshots
-Not yet. Required in `docs/evidence/`.
+Local screenshots in docs/evidence/screenshots/ (desktop and 375 px, KK, RU, EN). Live-site screenshots not yet saved.
 
 ## Checks on hosted site
-Not yet. Required: all three languages, all sections, contact links, mobile layout, HTTPS.
+- Opened in Chrome over HTTPS at "/" and "/?i=1" (InfinityFree address).
+- Title, <html lang>, eight data-section blocks, three language buttons: all correct in KK, RU and EN.
+- Stylesheet and script loaded; no http:// assets.
+- Page width at 375 px equals viewport (no horizontal scroll).
+- Command-line requests (curl) fail with SSL EOF / empty reply: host bot protection, not a site error.
 
 ## Hosting limitations
-Unknown until the account is used. InfinityFree is free and may have downtime or upload limits.
+- Free plan; hosting may be down or slow at times.
+- Bot protection blocks non-browser clients.
+- Custom SSL certificate was issued by the host; renewal is handled by the host.

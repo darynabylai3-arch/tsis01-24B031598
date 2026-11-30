@@ -2,7 +2,7 @@
   "student_id": "24B031598",
   "full_name": "Abylay Daryn",
   "group": "CSCI2208 Software Engineering, Fall 2026",
-  "site_url": "https://",
+  "site_url": "https://darynabylay.site.je/",
   "repo_url": "https://github.com/darynabylai3-arch/tsis01-24B031598",
   "release_tag": "v1.0",
   "vibe_platform": "Claude",
@@ -13,5 +13,9 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Hosting on InfinityFree free plan; the host's bot protection blocks command-line requests, browsers open the site normally",
+    "Kazakh and Russian texts were written with AI help and reviewed only by the author",
+    "No projects section content beyond this website; no login"
+  ]
 }

@@ -10,12 +10,22 @@ stage: debugging
 Student asked to run the project. The first local server did not show the site.
 
 ## Exact prompt
-`запустика проэкт`
+```
+запустика проэкт
+```
 
 ## Complete response
-> NOTE: Summary written from memory of the session, not a verbatim copy. Replace with the exact text from the transcript before submission.
+Verbatim assistant text blocks from the session transcript (tool calls and tool outputs omitted; no text was edited).
 
-Assistant started `python3 -m http.server` on port 8000 and got HTTP 404. It then checked port 8765 and found an unrelated page ("Простой сайт") on it, because a different process held the port. The assistant did not stop that process, started the site on port 8011 and opened it in Chrome.
+Порт 8000 занят другим сервером, поэтому вернулся 404. Запущу на свободном порту.
+
+Проект запущен и открыт в Chrome:
+
+**http://127.0.0.1:8011/index.html**
+
+Сервер работает в фоне на вашем компьютере, так что сайт открывается только локально. Переключайте KK, RU и EN в правом верхнем углу.
+
+Чтобы остановить сервер, выполните в терминале `pkill -f "http.server 8011"`. Если хотите запустить его снова, перейдите в `/Users/darn/tsis01-24B031598/src` и выполните `python3 -m http.server 8011`.
 
 ## Output used
 Local URL http://127.0.0.1:8011/index.html for the student.

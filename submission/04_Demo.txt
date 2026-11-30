@@ -1,0 +1,7 @@
+URL: https://darynabylay.site.je/
+Commit: v1.0
+Test credentials: not required
+Known limitations:
+- Free InfinityFree hosting; its bot protection blocks command-line requests, browsers open the site normally.
+- Kazakh and Russian texts reviewed only by the author.
+- No login, no forms.
