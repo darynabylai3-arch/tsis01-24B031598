@@ -1,0 +1,10 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,"Open index.html, click RU","html lang=ru, Russian text","html lang=ru, Russian text",PASS,2026-11-30,"none (live check in Chrome, not saved)",
+T-02,AC-02,language,"Open index.html, click KK","html lang=kk, Kazakh text","html lang=kk, Kazakh text",PASS,2026-11-30,"none (live check in Chrome, not saved)",
+T-03,AC-03,navigation,Inspect DOM for data-section blocks,"8 sections present: intro, education, subjects, activities, projects, plans, contact, privacy","8 sections present, same names",PASS,2026-11-30,none (DOM check in Chrome),
+T-04,AC-04,links,Read contact links in DOM,Telegram and LinkedIn links use https://,Both links use https://,PASS,2026-11-30,none (DOM check in Chrome),
+T-05,AC-05,content,"Read privacy section text in EN, RU, KK","Text states phone, address, grades and documents are not published",Stated in all three languages,PASS,2026-11-30,none (DOM check in Chrome),
+T-06,AC-06,language,"Click each language, read document.title",Title changes to language-specific text,"Title changed in KK, RU and EN",PASS,2026-11-30,none (DOM check in Chrome),
+T-07,,markup,Check meta charset and viewport tags,meta charset=utf-8 and viewport present,Both present,PASS,2026-11-30,none (DOM check in Chrome),
+T-09,NFR-05,performance,Check for external http(s) assets other than the course links,No third-party scripts/fonts,Only local files and two HTTPS links,PASS,2026-11-30,none (DOM check in Chrome),
+T-10,NFR-02,accessibility,Count img elements without alt,0 images without alt,0 images (no images on site yet),PASS,2026-11-30,none (DOM check in Chrome),
