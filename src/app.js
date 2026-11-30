@@ -101,5 +101,26 @@
     });
   });
 
-  setLang("en");
+
+  // Reveal sections on scroll (progressive enhancement; respects reduced motion).
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+  var blocks = document.querySelectorAll(".block");
+  blocks.forEach(function (el) { el.classList.add("reveal"); });
+  if (reduce || !("IntersectionObserver" in window)) {
+    blocks.forEach(function (el) { el.classList.add("is-visible"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add("is-visible");
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    blocks.forEach(function (el) { io.observe(el); });
+  }
+
+  var fromUrl = new URLSearchParams(window.location.search).get("lang");
+  setLang(T[fromUrl] ? fromUrl : "en");
 })();
