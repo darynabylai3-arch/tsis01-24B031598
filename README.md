@@ -4,7 +4,7 @@
 
 - Name: Abylay Daryn
 - Student ID: 24B031598
-- Group: CSCI2208 Software Engineering, Fall 2026
+- Group: Thu, 14:00-17:00 (course: Software Engineering, Fall 2026)
 
 ## Links
 
