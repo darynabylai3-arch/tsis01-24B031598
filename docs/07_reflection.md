@@ -20,4 +20,4 @@ I did not check the site on a real phone, and I have not yet had another person 
 - Hosting is not yet done. InfinityFree may have downtime or upload limits.
 
 ## Next improvement
-The next step is a manual test with another person, followed by a review of the translations. After that, I would add a real project section, with links only where they are safe to publish, and run the agentic code review that the course requires.
+The next step is a manual test with another person, followed by a review of the translations. Writing the requirements before the code made it easier to check each change against a specific acceptance criterion. After that, I would add a real project section, with links only where they are safe to publish, and run the agentic code review that the course requires.
