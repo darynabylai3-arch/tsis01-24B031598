@@ -1,20 +1,17 @@
 id,type,parent,text,priority,iteration
 FR-01,FR,,"Visitor can switch language (kk, ru, en) on every main page",high,1
-US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
-AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
-US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
-AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh and html lang is kk",high,1
 FR-02,FR,,"Site shows intro, education, subjects, activities, projects, plans, contact and privacy sections",high,1
-US-03,US,FR-02,As a visitor I want to find education and interests quickly,high,1
-AC-03,AC,US-03,"Given the home page, When I scroll, Then the eight sections with data-section are visible in order",medium,1
 FR-03,FR,,"Visitor can open contact links (Telegram, LinkedIn) from the contact section",medium,1
-US-04,US,FR-03,As a visitor I want to contact the author,medium,1
-AC-04,AC,US-04,"Given the contact section, When I click a link, Then it opens an HTTPS page in a new tab or the same tab",medium,1
 FR-04,FR,,Site shows a privacy statement that describes what is not published,high,1
-US-05,US,FR-04,As a visitor I want to know what personal data the site does not show,medium,2
-AC-05,AC,US-05,"Given the privacy section, Then it states that phone, address, grades and documents are not published",medium,2
 FR-05,FR,,Each language sets a meaningful page title,medium,1
-US-06,US,FR-05,As a visitor I want the browser tab to show the page name in my language,low,2
+FR-06,FR,,Each main page has a shareable link that opens directly in the chosen language (?lang=kk|ru|en),medium,2
+FR-07,FR,,"Contact links open HTTPS pages (Telegram, LinkedIn) and no other external link is used",high,1
+FR-08,FR,,Site works without JavaScript for its main content (English text is present in HTML),medium,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh and html lang is kk",high,1
+AC-03,AC,US-03,"Given the home page, When I scroll, Then the eight sections with data-section are visible in order",medium,1
+AC-04,AC,US-04,"Given the contact section, When I click a link, Then it opens an HTTPS page in a new tab or the same tab",medium,1
+AC-05,AC,US-05,"Given the privacy section, Then it states that phone, address, grades and documents are not published",medium,2
 AC-06,AC,US-06,"Given a language is selected, Then document.title is translated to that language",low,2
 NFR-01,NFR,,Responsive: no horizontal scrolling at 375 px width,high,2
 NFR-02,NFR,,Accessibility: every image has alt text and buttons have visible focus styles,high,2
@@ -22,3 +19,9 @@ NFR-03,NFR,,Privacy: no personal data beyond the public list in docs/02_content_
 NFR-04,NFR,,Security: all external links and assets use HTTPS,high,2
 NFR-05,NFR,,Performance: no third-party scripts or fonts; page loads from three local files,medium,1
 NFR-06,NFR,,Maintainability: translatable text is kept in one dictionary in src/app.js,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+US-03,US,FR-02,As a visitor I want to find education and interests quickly,high,1
+US-04,US,FR-03,As a visitor I want to contact the author,medium,1
+US-05,US,FR-04,As a visitor I want to know what personal data the site does not show,medium,2
+US-06,US,FR-05,As a visitor I want the browser tab to show the page name in my language,low,2
