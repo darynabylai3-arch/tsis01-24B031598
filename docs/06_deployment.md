@@ -14,7 +14,7 @@ v1.0 — created on the final commit (see submission/04_Demo.txt and the form). 
 2026-11-30 (first upload and checks on the live site).
 
 ## Screenshots
-Local screenshots in docs/evidence/screenshots/ (desktop and 375 px, KK, RU, EN). Live-site screenshots not yet saved.
+Local screenshots in docs/evidence/screenshots/ (desktop and 375 px, KK, RU, EN). Live-site screenshot: docs/evidence/screenshots/live-desktop-en.png (taken 2026-11-30 from https://darynabylay.site.je/).
 
 ## Live site update
 After the review fixes the three files in `src/` were uploaded again to htdocs (index.html, style.css, app.js) so that the live site matches the tagged commit.

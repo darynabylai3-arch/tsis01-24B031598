@@ -1,6 +1,6 @@
 # Design
 
-Status: final for submission. Teacher approval at Checkpoint #02 still pending.
+Status: final for submission. Checkpoint #02 is the save point `checkpoint-02` (see 08_checkpoints.md); no teacher approval is recorded.
 
 
 > Note: the teacher allowed the student to choose the architecture and design decisions. The decisions below are the student's own, with trade-offs. Reported by the student; not yet confirmed in writing.

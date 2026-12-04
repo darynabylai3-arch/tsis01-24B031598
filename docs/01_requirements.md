@@ -1,6 +1,6 @@
 # Requirements baseline
 
-Status: final for submission. Teacher approval at Checkpoint #01 still pending.
+Status: final for submission. Checkpoint #01 is the save point `checkpoint-01` (see 08_checkpoints.md); no teacher approval is recorded.
 
 ## Target audience
 Teachers and classmates at KBTU, and recruiters for ML / data science junior roles, who want a short, truthful overview of the author.
