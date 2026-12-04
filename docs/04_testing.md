@@ -1,10 +1,10 @@
 # Testing, security and quality
 
 ## Automated checks
-No automated test suite. Checks were run in Chrome with JavaScript on the page (DOM checks, language switching, title and meta checks, scroll width, computed styles) and recorded in `tests.csv` (T-01 to T-19). The 375 px check was run in a 375 px wide frame, because the browser window could not be resized. The same checks were run again on the live site (T-15, T-16).
+No automated test suite. Checks were run in Chrome with JavaScript on the page (DOM checks, language switching, title and meta checks, scroll width, computed styles) and recorded in `tests.csv` (T-01 to T-22). The 375 px check was run in a 375 px wide frame, because the browser window could not be resized. The same checks were run again on the live site (T-15, T-16).
 
 ## Manual user testing
-Done (T-14). Alibek Anuarbek (another person; name published with his consent) tested the site on a MacBook (M4 Pro) and an iPhone 13 in Chrome. He switched all three languages, pressed every button and reported no defects.
+Done (T-14, T-20, T-21). Alibek Anuarbek (another person; name published with his consent) tested the site on a MacBook (M4 Pro) and an iPhone 13 in Chrome, then on an Android phone and in Safari. He switched all three languages, pressed every button and reported no defects. He also reviewed the Kazakh and Russian translations (T-22).
 
 ## Code review
 Done. See `05_ai_review.md`: 5 findings, 3 accepted, 1 corrected, 1 rejected. Two accepted findings were defects (R-01 untranslated meta description, R-03 anchors hidden under the sticky header) and were fixed in commit `e5e1330`.

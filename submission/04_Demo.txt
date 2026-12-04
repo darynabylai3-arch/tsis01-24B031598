@@ -3,5 +3,5 @@ Commit: v1.0
 Test credentials: not required
 Known limitations:
 - Free InfinityFree hosting; its bot protection blocks command-line requests, browsers open the site normally.
-- Kazakh and Russian texts reviewed only by the author.
+- Kazakh and Russian texts reviewed by the author and checked by a native speaker (Alibek Anuarbek).
 - No login, no forms.
